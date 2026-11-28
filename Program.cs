@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
-using Scalar.AspNetCore;
+using Microsoft.OpenApi.Models;
 using WebApiAssignment.Data;
 using WebApiAssignment.Models;
 
@@ -50,8 +50,35 @@ builder.Services.AddAuthentication(options =>
 
 builder.Services.AddControllers();
 
-// 4. تفعيل OpenAPI المدمج في .NET 10
-builder.Services.AddOpenApi();
+// 4. تفعيل Swagger مع دعم زر Authorize للتوكن JWT
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Name = "Authorization",
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        In = ParameterLocation.Header,
+        Description = "أدخل التوكن مباشرة بدون كتابة كلمة Bearer"
+    });
+
+    options.AddSecurityRequirement(new OpenApiSecurityRequirement
+    {
+        {
+            new OpenApiSecurityScheme
+            {
+                Reference = new OpenApiReference
+                {
+                    Type = ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
+            },
+            Array.Empty<string>()
+        }
+    });
+});
 
 var app = builder.Build();
 
@@ -62,9 +89,13 @@ using (var scope = app.Services.CreateScope())
     dbContext.Database.Migrate();
 }
 
-// تفعيل OpenAPI و Scalar في جميع البيئات (بما فيها الاستضافة)
-app.MapOpenApi();
-app.MapScalarApiReference();
+// تفعيل Swagger UI في جميع البيئات
+app.UseSwagger();
+app.UseSwaggerUI(options =>
+{
+    options.SwaggerEndpoint("/swagger/v1/swagger.json", "WebApiAssignment v1");
+    options.RoutePrefix = "swagger";
+});
 
 app.UseHttpsRedirection();
 

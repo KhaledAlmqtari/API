@@ -8,7 +8,6 @@ D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Azure.Core.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Azure.Identity.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
-D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.AspNetCore.OpenApi.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.Bcl.AsyncInterfaces.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.Bcl.Cryptography.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.Data.SqlClient.dll
@@ -26,7 +25,9 @@ D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.Iden
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.IdentityModel.Tokens.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.OpenApi.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Microsoft.SqlServer.Server.dll
-D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Scalar.AspNetCore.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Swashbuckle.AspNetCore.Swagger.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\System.ClientModel.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\System.Configuration.ConfigurationManager.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\publish\System.IdentityModel.Tokens.Jwt.dll

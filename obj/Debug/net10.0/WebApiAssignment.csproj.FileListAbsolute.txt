@@ -11,7 +11,6 @@ D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Azur
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Humanizer.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
-D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Microsoft.Build.dll
@@ -167,4 +166,13 @@ D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\obj\Debug\net10.0\refi
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\obj\Debug\net10.0\WebApiAssignment.pdb
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\obj\Debug\net10.0\WebApiAssignment.genruntimeconfig.cache
 D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\obj\Debug\net10.0\ref\WebApiAssignment.dll
-D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Scalar.AspNetCore.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\web.config
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\appsettings.Development.json
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\appsettings.json
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\WebApiAssignment.deps.json
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\WebApiAssignment.runtimeconfig.json
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\publish\WebApiAssignment.staticwebassets.endpoints.json
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\university\flutter hw.2\AssignmentApi\WebApiAssignment\obj\Debug\net10.0\WebApiAssignment.sourcelink.json
